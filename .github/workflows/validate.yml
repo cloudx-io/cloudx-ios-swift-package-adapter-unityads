@@ -38,6 +38,6 @@ jobs:
       - name: Verify artifact checksum
         run: |
           curl --fail --location --output /tmp/CloudXUnityAdsAdapter.xcframework.zip \
-            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-unityads/releases/download/binary/4210000.0.0/CloudXUnityAdsAdapter.xcframework.zip
+            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-unityads/releases/download/binary/4220000.0.0/CloudXUnityAdsAdapter.xcframework.zip
           test "$(swift package compute-checksum /tmp/CloudXUnityAdsAdapter.xcframework.zip)" = \
-            "ecacc5b05cbb3b37df325873c1ffd33553385bfa53fa72d764d5b85041fd6c34"
+            "29342c312de9160c2f07bbda3b525a503d26795e2ffd7d0a6616561efee2860d"
