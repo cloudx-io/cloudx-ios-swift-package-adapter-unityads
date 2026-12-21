@@ -24,6 +24,7 @@ flag to retain the adapter registration code.
 
 | Package version | CloudX adapter | Unity Ads SDK |
 | --- | --- | --- |
+| `4220000.0.0` | `4.22.0.0` | `4.22.0` |
 | `4210000.0.0` | `4.21.0.0` | `4.21.0` |
 | `4200101.0.0` | `4.20.1.1` | `4.20.1` |
 | `4200100.0.0` | `4.20.1.0` | `4.20.1` |

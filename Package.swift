@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package.git",
-            exact: "4.21.0"
+            exact: "4.22.0"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXUnityAdsAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-unityads/releases/download/binary/4210000.0.0/CloudXUnityAdsAdapter.xcframework.zip",
-            checksum: "ecacc5b05cbb3b37df325873c1ffd33553385bfa53fa72d764d5b85041fd6c34"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-unityads/releases/download/binary/4220000.0.0/CloudXUnityAdsAdapter.xcframework.zip",
+            checksum: "29342c312de9160c2f07bbda3b525a503d26795e2ffd7d0a6616561efee2860d"
         ),
         .target(
             name: "CloudXUnityAdsAdapterPackage",
